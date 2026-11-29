@@ -2,7 +2,7 @@
 
 > **Trạng thái:** v0.3 · **Ngày:** 2026-11-22 · **v0.2:** bỏ backend → còn 2 khối `ml/` và `frontend/`. · **v0.3:** thêm thư mục `supabase/` (SQL chạy tay, tài khoản tùy chọn theo ADR_backend_sync).
 > Các file cấu hình ở §2 **đã được tạo** trong Phase 0 (P0-02) và đồng bộ với v0.2.
-> Áp dụng `quy_trinh_ai_agent.md` Step 3: phân bổ context, nạp skill có sẵn từ GitHub, đặt rule/constraint chặt.
+> Cách dùng agent khi triển khai: phân bổ context, nạp skill có sẵn từ GitHub, đặt rule/constraint chặt.
 
 ---
 
